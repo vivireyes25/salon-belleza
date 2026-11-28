@@ -693,3 +693,124 @@ header.oculto {
   color: var(--negro) !important;
   text-decoration: none !important;
 }
+
+/*PÁGINAS DE CURSOS*/
+
+.detalle-curso {
+  min-height: 100vh;
+  padding: 110px 8%;
+  background: var(--negro);
+  color: var(--crema);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Título */
+.detalle-curso h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 60px;
+  color: var(--dorado);
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* Descripción */
+.detalle-curso > p:first-of-type {
+  max-width: 650px;
+  color: var(--gris);
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+/* Subtítulo */
+.detalle-curso h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 36px;
+  color: var(--dorado-claro);
+  margin: 25px 0 20px;
+}
+
+/* Lista */
+.detalle-curso ul {
+  width: 100%;
+  max-width: 600px;
+  text-align: left;
+
+  color: var(--gris);
+  line-height: 2;
+  font-size: 16px;
+
+  margin: 0 auto 30px;
+  padding-left: 25px;
+}
+
+/* Incluye y modalidad */
+.detalle-curso p {
+  color: var(--gris);
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.detalle-curso strong {
+  color: var(--crema);
+}
+
+/* Botón volver */
+.volver-cursos {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 13px 28px;
+
+  background: var(--dorado);
+  color: var(--negro) !important;
+
+  text-decoration: none !important;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.volver-cursos:hover {
+  background: var(--dorado-claro);
+  transform: translateY(-3px);
+}
+
+/* Línea decorativa */
+.detalle-curso::before {
+  content: "";
+  width: 70px;
+  height: 2px;
+  background: var(--dorado);
+  margin-bottom: 30px;
+}
+
+/*CELULAR*/
+
+@media (max-width: 700px) {
+
+  .detalle-curso {
+    padding: 80px 25px;
+  }
+
+  .detalle-curso h1 {
+    font-size: 45px;
+  }
+
+  .detalle-curso h2 {
+    font-size: 30px;
+  }
+
+  .detalle-curso > p:first-of-type {
+    font-size: 15px;
+  }
+
+  .detalle-curso ul {
+    font-size: 15px;
+  }
+
+}
