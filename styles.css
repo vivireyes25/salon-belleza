@@ -740,12 +740,15 @@ header.oculto {
   max-width: 600px;
   text-align: left;
 
+  background: var(--carbon);
+  border: 1px solid rgba(201, 162, 39, 0.5);
+
   color: var(--gris);
   line-height: 2;
   font-size: 16px;
 
   margin: 0 auto 30px;
-  padding-left: 25px;
+  padding: 20px 35px;
 }
 
 /* Incluye y modalidad */
