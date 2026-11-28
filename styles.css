@@ -698,7 +698,7 @@ header.oculto {
 
 .detalle-curso {
   min-height: 100vh;
-  padding: 110px 8%;
+  padding: 80px 8%;
   background: var(--negro);
   color: var(--crema);
   text-align: center;
@@ -711,7 +711,7 @@ header.oculto {
 /* Título */
 .detalle-curso h1 {
   font-family: "Cormorant Garamond", serif;
-  font-size: 60px;
+  font-size: 55px;
   color: var(--dorado);
   margin-bottom: 20px;
   letter-spacing: 1px;
