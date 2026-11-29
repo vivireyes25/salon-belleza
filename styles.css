@@ -360,6 +360,7 @@ footer {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 1.5rem;
+  margin-bottom: 100px;
 }
 
 .categoria-boton {
@@ -379,8 +380,9 @@ footer {
 
 .categoria-boton img {
   width: 100%;
-  height: 170px;
-  object-fit: cover;
+  height: 190px;
+  object-fit: conntain;
+  background: var(--carbon);
   display: block;
 }
 
