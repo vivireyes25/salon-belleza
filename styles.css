@@ -819,3 +819,11 @@ header.oculto {
   }
 
 }
+
+.servicios h2 {
+  text-align: center;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 42px;
+  color: var(--dorado);
+  margin-bottom: 40px;
+}
